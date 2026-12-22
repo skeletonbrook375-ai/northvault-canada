@@ -1,255 +1,355 @@
 ﻿/**
- * NORTHVAULTS - Trading Card Mystery Boxes (Canada)
- * Core Application Engine & Data Layer
- * 20 Mystery Box Designs (Starter, Collector, Premium)
+ * NORTHVAULTS CANADA - Building Blocks & Giant Plush Teddy Bears
+ * Core Storefront Engine, Variant Swatches, Gallery & COD Checkout (CAD)
  */
 
-const BOX_DISCLAIMER =
-  'Each box contains an assortment of trading cards (may include singles and/or booster packs from various sets and eras). Contents vary; no specific card, set, rarity or value is guaranteed. These are NorthVaults-packed mystery boxes — not original manufacturer factory-sealed products. Not affiliated with or endorsed by any trading card game publisher. Box artwork shown is our packaging design.';
-
-const TIER_LABELS = {
-  starter: 'Starter',
-  collector: 'Collector',
-  premium: 'Premium'
+const ERA_LABELS = {
+  blocks: 'Building Blocks',
+  plush: 'Plush Teddy Bears'
 };
 
 const PRODUCTS = [
   {
     id: 1,
-    era: 'starter',
-    title: 'Crimson Phoenix Trading Card Mystery Box',
-    subtitle: 'Starter Tier &bull; Assorted Trading Cards',
-    priceCAD: 189,
-    desc: `Crimson and burnished-gold box featuring our fiery phoenix packaging artwork. ${BOX_DISCLAIMER}`
+    sku: 'NV-BB-101',
+    era: 'blocks',
+    category: 'Classic Bricks',
+    specPill: '200 pcs • Ages 3+',
+    badge: 'Popular Pick',
+    color: 'Multicolour',
+    title: '200-Piece Classic Building Blocks Set — Primary Colours',
+    subtitle: 'Building Blocks • 200 Interlocking Bricks (Red, Blue, Yellow, Green)',
+    priceCAD: 39,
+    image: 'images/nv-bb-101-1.jpg',
+    gallery: ['images/nv-bb-101-1.jpg', 'images/nv-bb-101-2.jpg', 'images/nv-bb-101-3.jpg'],
+    desc: 'A colourful 200-piece assortment of classic interlocking building bricks in bright primary red, blue, yellow, and green. Precision-moulded for a secure clutch that holds firmly during play while staying easy for small hands to assemble and take apart.',
+    contents: [
+      '200 classic interlocking building bricks in 4 primary colours',
+      'Balanced mix of standard rectangular and square bricks',
+      'Compatible with standard building-brick baseplates and sets'
+    ]
   },
   {
     id: 2,
-    era: 'starter',
-    title: 'Sapphire Serpent Trading Card Mystery Box',
-    subtitle: 'Starter Tier &bull; Assorted Trading Cards',
-    priceCAD: 215,
-    desc: `Cobalt-blue and silver box featuring our sapphire crystal and serpent packaging artwork. ${BOX_DISCLAIMER}`
+    sku: 'NV-BB-102',
+    era: 'blocks',
+    category: 'Educational Blocks',
+    specPill: '90 pcs + 50 cards',
+    badge: 'Educational Set',
+    color: 'Multicolour',
+    title: '90-Piece Large Alphabet & Number Learning Blocks with Carry Case',
+    subtitle: 'Educational Blocks • 42 Printed A–Z / 0–9 Blocks, 48 Solid Blocks & 50 Cards',
+    priceCAD: 49,
+    image: 'images/nv-bb-102-1.jpg',
+    gallery: ['images/nv-bb-102-1.jpg', 'images/nv-bb-102-2.jpg', 'images/nv-bb-102-3.jpg'],
+    desc: 'An all-in-one early learning building set designed for preschoolers and young builders. Includes 42 large printed blocks featuring letters A–Z, numbers 0–9, and colour words, plus 48 solid-colour big blocks and 50 guided activity cards packed inside a portable blue carry case with a built-in baseplate lid.',
+    contents: [
+      '42 printed large blocks (letters A–Z, numbers 0–9, and 6 colour words)',
+      '48 solid-colour large building blocks in assorted shapes',
+      '50 double-sided alphabet, number, and build-challenge activity cards',
+      'Blue carry case with integrated building baseplate lid'
+    ]
   },
   {
     id: 3,
-    era: 'starter',
-    title: 'Emerald Forest Spirit Trading Card Mystery Box',
-    subtitle: 'Starter Tier &bull; Assorted Trading Cards',
-    priceCAD: 249,
-    desc: `Emerald-green and bronze box featuring our woodland spirit packaging artwork. ${BOX_DISCLAIMER}`
+    sku: 'NV-BB-103',
+    era: 'blocks',
+    category: 'Large Blocks',
+    specPill: '97 large pcs',
+    badge: 'Portable Case',
+    color: 'Multicolour',
+    title: '97-Piece Large Building Blocks Set with Orange Carry Case',
+    subtitle: 'Large Blocks • 97 Chunky Blocks & Built-In Baseplate Storage Case',
+    priceCAD: 45,
+    image: 'images/nv-bb-103-1.jpg',
+    gallery: ['images/nv-bb-103-1.jpg', 'images/nv-bb-103-2.jpg'],
+    desc: 'Bright, chunky large building blocks stored neatly in a sturdy orange carry case whose front panel doubles as a vertical building baseplate. Ideal for spelling names, building letters, hearts, towers, and imaginative shapes at home or on the go.',
+    contents: [
+      '97 large interlocking building blocks in pastel and bright shades',
+      'Orange storage carry case with handle and built-in baseplate front',
+      'Smooth rounded edges sized for comfortable grip by young hands'
+    ]
   },
   {
     id: 4,
-    era: 'starter',
-    title: 'Amethyst Arcane Trading Card Mystery Box',
-    subtitle: 'Starter Tier &bull; Assorted Trading Cards',
-    priceCAD: 279,
-    desc: `Royal-purple prism box featuring our floating amethyst crystal obelisk packaging artwork. ${BOX_DISCLAIMER}`
+    sku: 'NV-BB-104',
+    era: 'blocks',
+    category: 'Bulk Brick Pack',
+    specPill: '204 large pcs',
+    badge: 'Bulk Value',
+    color: 'Red / Blue / Yellow / Green',
+    title: '204-Piece Large Building Blocks Set — 4 Classic Colours',
+    subtitle: 'Bulk Brick Pack • 96 Squares (2×2), 36 Rectangles (2×4), 72 Tall (1×2)',
+    priceCAD: 69,
+    image: 'images/nv-bb-104-1.jpg',
+    gallery: ['images/nv-bb-104-1.jpg', 'images/nv-bb-104-2.jpg', 'images/nv-bb-104-3.jpg'],
+    desc: 'A generous 204-piece bulk pack of oversized building blocks in four timeless primary colours (red, blue, yellow, and green). Designed for open-ended family play, classrooms, and playrooms with a balanced ratio of 2×2 squares, 2×4 rectangles, and tall 1×2 pillars.',
+    contents: [
+      '96 large square blocks (2×2 studs)',
+      '36 large rectangular blocks (2×4 studs)',
+      '72 tall narrow blocks (1×2 studs)',
+      'Four classic primary colours: red, blue, yellow, and green'
+    ]
   },
   {
     id: 5,
-    era: 'collector',
-    title: 'Amber Storm Bird Trading Card Mystery Box',
-    subtitle: 'Collector Tier &bull; Assorted Trading Cards',
-    priceCAD: 299,
-    desc: `Amber-yellow and copper box featuring our storm-bird and lightning crystal packaging artwork. ${BOX_DISCLAIMER}`
+    sku: 'NV-BB-105',
+    era: 'blocks',
+    category: 'Bulk Brick Pack',
+    specPill: '204 pcs • 12 Colours',
+    badge: '12-Colour Pack',
+    color: 'Multicolour (12 Colours)',
+    title: '204-Piece Large Building Blocks Set — 12 Rainbow Colours',
+    subtitle: 'Bulk Brick Pack • 204 Oversized Blocks in 12 Shades incl. Clear Accents',
+    priceCAD: 75,
+    image: 'images/nv-bb-105-1.jpg',
+    gallery: ['images/nv-bb-105-1.jpg', 'images/nv-bb-105-2.jpg', 'images/nv-bb-105-3.jpg'],
+    desc: 'Expand creative play with 204 large interlocking building blocks across 12 vivid colours — including red, blue, yellow, green, orange, pink, purple, white, grey, black, brown, and translucent clear bricks. Great for solo builds, sibling projects, and screen-free play.',
+    contents: [
+      '96 large square blocks (2×2 studs)',
+      '36 large rectangular blocks (2×4 studs)',
+      '72 tall narrow blocks (1×2 studs)',
+      '12 distinct colours including translucent clear accent blocks'
+    ]
   },
   {
     id: 6,
-    era: 'collector',
-    title: 'Obsidian Star Dragon Trading Card Mystery Box',
-    subtitle: 'Collector Tier &bull; Assorted Trading Cards',
-    priceCAD: 325,
-    desc: `Obsidian-black holographic-style box featuring our geometric dragon and star-orb packaging artwork. ${BOX_DISCLAIMER}`
+    sku: 'NV-TB-201',
+    era: 'plush',
+    category: 'Giant Plush',
+    specPill: '100 cm • 4 Colours',
+    badge: '4 Colours',
+    color: 'Light Tan',
+    title: 'Giant Plush Teddy Bear with Gingham Bow (100 cm / 39")',
+    subtitle: 'Signature Giant Plush • 100 cm Tall • 4 Selectable Colours',
+    priceCAD: 99,
+    image: 'images/nv-tb-201-tan-1.jpg',
+    gallery: ['images/nv-tb-201-tan-1.jpg', 'images/nv-tb-201-size.jpg'],
+    desc: 'An oversized 100 cm (39-inch) ultra-soft plush teddy bear finished with a classic gingham ribbon bow, embroidered smile, and cuddly plush filling. Available in four timeless colours — Light Tan, Cream White, Soft Pink, and Chestnut Brown — making a memorable birthday, baby-shower, or holiday gift shipped free across Canada.',
+    contents: [
+      '1 × Giant 100 cm (39") plush teddy bear in your selected colour',
+      'Pre-tied gingham check ribbon bow',
+      'Soft surface-washable plush outer fabric with polyester fibre fill'
+    ],
+    variants: [
+      {
+        id: 'light-tan',
+        name: 'Light Tan',
+        hex: '#DFC39B',
+        sku: 'NV-TB-201-TAN',
+        image: 'images/nv-tb-201-tan-1.jpg',
+        gallery: ['images/nv-tb-201-tan-1.jpg', 'images/nv-tb-201-size.jpg']
+      },
+      {
+        id: 'cream-white',
+        name: 'Cream White',
+        hex: '#F6EDE4',
+        sku: 'NV-TB-201-CRM',
+        image: 'images/nv-tb-201-cream-1.jpg',
+        gallery: ['images/nv-tb-201-cream-1.jpg', 'images/nv-tb-201-cream-2.jpg', 'images/nv-tb-201-size.jpg']
+      },
+      {
+        id: 'soft-pink',
+        name: 'Soft Pink',
+        hex: '#F7B7CE',
+        sku: 'NV-TB-201-PNK',
+        image: 'images/nv-tb-201-pink-1.jpg',
+        gallery: ['images/nv-tb-201-pink-1.jpg', 'images/nv-tb-201-pink-2.jpg', 'images/nv-tb-201-size.jpg']
+      },
+      {
+        id: 'chestnut-brown',
+        name: 'Chestnut Brown',
+        hex: '#9A4B24',
+        sku: 'NV-TB-201-BRN',
+        image: 'images/nv-tb-201-brown-1.jpg',
+        gallery: ['images/nv-tb-201-brown-1.jpg', 'images/nv-tb-201-brown-2.jpg', 'images/nv-tb-201-size.jpg']
+      }
+    ]
   },
   {
     id: 7,
-    era: 'collector',
-    title: 'Pearl Seraph Trading Card Mystery Box',
-    subtitle: 'Collector Tier &bull; Assorted Trading Cards',
-    priceCAD: 349,
-    desc: `Pearl-white and champagne-gold box featuring our winged sunstone prism packaging artwork. ${BOX_DISCLAIMER}`
+    sku: 'NV-TB-202',
+    era: 'plush',
+    category: 'Gift Edition Plush',
+    specPill: '91 cm • Gift Box',
+    badge: 'Gift Edition',
+    color: 'Crimson Red',
+    title: 'Crimson Red Giant Plush Teddy Bear with Ribbon & Heart Gift Box (91 cm / 36")',
+    subtitle: 'Gift Edition Plush • 91 cm Tall • Matching Satin Bow & Heart Gift Box',
+    priceCAD: 109,
+    image: 'images/nv-tb-202-1.jpg',
+    gallery: ['images/nv-tb-202-1.jpg', 'images/nv-tb-202-2.jpg'],
+    desc: 'A rich crimson-red 91 cm (36-inch) plush teddy bear paired with a red heart-shaped keepsake gift box and white ribbon trim. Crafted with velvety plush fur, white muzzle and paw pads, and a matching sheer red satin neck bow — ideal for anniversaries, holidays, and special celebrations.',
+    contents: [
+      '1 × 91 cm (36") crimson red giant plush teddy bear',
+      'Matching sheer red satin ribbon neck bow',
+      'Coordinated red heart-shaped gift box with white ribbon accent'
+    ]
   },
   {
     id: 8,
-    era: 'collector',
-    title: 'Teal Leviathan Trading Card Mystery Box',
-    subtitle: 'Collector Tier &bull; Assorted Trading Cards',
-    priceCAD: 365,
-    desc: `Teal-cyan and silver box featuring our sea-leviathan and ice-crystal packaging artwork. ${BOX_DISCLAIMER}`
+    sku: 'NV-TB-203',
+    era: 'plush',
+    category: 'Giant Plush',
+    specPill: '91 cm (36")',
+    badge: 'Soft Plush',
+    color: 'Butter Yellow',
+    title: 'Butter Yellow Giant Plush Teddy Bear with Satin Ribbon (91 cm / 36")',
+    subtitle: 'Ribbon Plush • 91 cm Tall • Warm Butter-Yellow Fur & White Paw Pads',
+    priceCAD: 89,
+    image: 'images/nv-tb-203-1.jpg',
+    gallery: ['images/nv-tb-203-1.jpg', 'images/nv-tb-203-2.jpg'],
+    desc: 'A sunny butter-yellow 91 cm (36-inch) plush teddy bear featuring fluffy soft fur, smooth white paw pads, a sweet stitched smile, and a matching sheer yellow ribbon bow. A bright, comforting companion for nurseries, bedrooms, and gifting.',
+    contents: [
+      '1 × 91 cm (36") butter-yellow giant plush teddy bear',
+      'Matching sheer yellow satin ribbon bow',
+      'Soft white foot pads & fluffy tail detail'
+    ]
   },
   {
     id: 9,
-    era: 'collector',
-    title: 'Magma Golem Trading Card Mystery Box',
-    subtitle: 'Collector Tier &bull; Assorted Trading Cards',
-    priceCAD: 389,
-    desc: `Burnt-orange and brass box featuring our volcanic stone-golem packaging artwork. ${BOX_DISCLAIMER}`
-  },
-  {
-    id: 10,
-    era: 'collector',
-    title: 'Cosmic Lotus Trading Card Mystery Box',
-    subtitle: 'Collector Tier &bull; Assorted Trading Cards',
-    priceCAD: 399,
-    desc: `Magenta-rose and chrome-silver box featuring our cosmic lotus and crescent moon packaging artwork. ${BOX_DISCLAIMER}`
-  },
-  {
-    id: 11,
-    era: 'premium',
-    title: 'Mossy Rune Trading Card Mystery Box',
-    subtitle: 'Premium Tier &bull; Assorted Trading Cards',
-    priceCAD: 419,
-    desc: `Forest-olive and gold-leaf box featuring our mossy rune monolith packaging artwork. ${BOX_DISCLAIMER}`
-  },
-  {
-    id: 12,
-    era: 'premium',
-    title: 'Astral Knight Trading Card Mystery Box',
-    subtitle: 'Premium Tier &bull; Assorted Trading Cards',
-    priceCAD: 435,
-    desc: `Midnight-navy and electric-cyan box featuring our astral knight and comet packaging artwork. ${BOX_DISCLAIMER}`
-  },
-  {
-    id: 13,
-    era: 'premium',
-    title: 'Ruby Chalice Trading Card Mystery Box',
-    subtitle: 'Premium Tier &bull; Assorted Trading Cards',
-    priceCAD: 449,
-    desc: `Burgundy-wine and rose-gold box featuring our winged chalice and ruby crystal packaging artwork. ${BOX_DISCLAIMER}`
-  },
-  {
-    id: 14,
-    era: 'premium',
-    title: 'Clockwork Dragon Trading Card Mystery Box',
-    subtitle: 'Premium Tier &bull; Assorted Trading Cards',
-    priceCAD: 465,
-    desc: `Slate-grey and copper box featuring our clockwork gear-dragon packaging artwork. ${BOX_DISCLAIMER}`
-  },
-  {
-    id: 15,
-    era: 'premium',
-    title: 'Aurora Spirit Wolf Trading Card Mystery Box',
-    subtitle: 'Premium Tier &bull; Assorted Trading Cards',
-    priceCAD: 479,
-    desc: `Turquoise-mint and silver box featuring our aurora spirit wolf packaging artwork. ${BOX_DISCLAIMER}`
-  },
-  {
-    id: 16,
-    era: 'premium',
-    title: 'Solar Sphinx Trading Card Mystery Box',
-    subtitle: 'Premium Tier &bull; Assorted Trading Cards',
-    priceCAD: 495,
-    desc: `Terracotta and bronze box featuring our winged guardian and solar disc packaging artwork. ${BOX_DISCLAIMER}`
-  },
-  {
-    id: 17,
-    era: 'premium',
-    title: 'Nebula Crystal Trading Card Mystery Box',
-    subtitle: 'Premium Tier &bull; Assorted Trading Cards',
-    priceCAD: 510,
-    desc: `Indigo-violet and gold box featuring our floating arcane crystals and nebula packaging artwork. ${BOX_DISCLAIMER}`
-  },
-  {
-    id: 18,
-    era: 'premium',
-    title: 'Frost Stag Trading Card Mystery Box',
-    subtitle: 'Premium Tier &bull; Assorted Trading Cards',
-    priceCAD: 525,
-    desc: `Ice-blue and white box featuring our crystalline frost-stag packaging artwork. ${BOX_DISCLAIMER}`
-  },
-  {
-    id: 19,
-    era: 'premium',
-    title: 'Emerald Cyber Serpent Trading Card Mystery Box',
-    subtitle: 'Premium Tier &bull; Assorted Trading Cards',
-    priceCAD: 539,
-    desc: `Charcoal-gunmetal and neon-emerald box featuring our arcane serpent and rune-stone packaging artwork. ${BOX_DISCLAIMER}`
-  },
-  {
-    id: 20,
-    era: 'premium',
-    title: 'Royal Griffin Trading Card Mystery Box',
-    subtitle: 'Premium Tier &bull; Assorted Trading Cards',
-    priceCAD: 549,
-    desc: `Royal-gold and crimson box featuring our crowned griffin emblem packaging artwork. ${BOX_DISCLAIMER}`
+    sku: 'NV-TB-204',
+    era: 'plush',
+    category: 'Giant Plush',
+    specPill: '91 cm (36")',
+    badge: 'Nursery Favourite',
+    color: 'Cloud Grey',
+    title: 'Cloud Grey Giant Plush Teddy Bear with Satin Ribbon (91 cm / 36")',
+    subtitle: 'Ribbon Plush • 91 cm Tall • Neutral Cloud-Grey Fur & Sheer Ribbon',
+    priceCAD: 89,
+    image: 'images/nv-tb-204-1.jpg',
+    gallery: ['images/nv-tb-204-1.jpg', 'images/nv-tb-204-2.jpg'],
+    desc: 'A soothing cloud-grey 91 cm (36-inch) giant plush teddy bear styled with a matching sheer silver-grey ribbon bow, soft white muzzle and foot pads, and warm stitched features. Its neutral tone pairs effortlessly with modern nurseries and living spaces.',
+    contents: [
+      '1 × 91 cm (36") cloud-grey giant plush teddy bear',
+      'Matching sheer silver-grey satin ribbon bow',
+      'Smooth white paw pads & plush stuffed body'
+    ]
   }
 ];
 
-const PROVINCIAL_TAX_RATES = {
-  ON: { name: 'Ontario', rate: 0.13, label: 'ON 13% HST' },
-  QC: { name: 'Quebec', rate: 0.14975, label: 'QC 14.975% GST+QST' },
-  BC: { name: 'British Columbia', rate: 0.12, label: 'BC 12% GST+PST' },
-  AB: { name: 'Alberta', rate: 0.05, label: 'AB 5% GST' },
-  MB: { name: 'Manitoba', rate: 0.12, label: 'MB 12% GST+PST' },
-  SK: { name: 'Saskatchewan', rate: 0.11, label: 'SK 11% GST+PST' },
-  NS: { name: 'Nova Scotia', rate: 0.15, label: 'NS 15% HST' },
-  NB: { name: 'New Brunswick', rate: 0.15, label: 'NB 15% HST' },
-  NL: { name: 'Newfoundland & Labrador', rate: 0.15, label: 'NL 15% HST' },
-  PE: { name: 'Prince Edward Island', rate: 0.15, label: 'PE 15% HST' },
-  YT: { name: 'Territories (YT/NT/NU)', rate: 0.05, label: 'Territories 5% GST' }
-};
+const HERO_SPOTLIGHT_IDS = [6, 2, 7];
+
+function addBusinessDays(start, count) {
+  const result = new Date(start.getTime());
+  let added = 0;
+  while (added < count) {
+    result.setDate(result.getDate() + 1);
+    const d = result.getDay();
+    if (d !== 0 && d !== 6) added += 1;
+  }
+  return result;
+}
+
+function getEstimatedDeliveryRange() {
+  const now = new Date();
+  const fmt = (d) =>
+    d.toLocaleDateString('en-CA', { weekday: 'short', month: 'short', day: 'numeric' });
+  const minDate = addBusinessDays(now, 4);
+  const maxDate = addBusinessDays(now, 11);
+  return `${fmt(minDate)} – ${fmt(maxDate)} (4–11 business days)`;
+}
 
 class AppState {
   constructor() {
-    this.currency = 'CAD';
-    this.exchangeRateUSD = 0.735;
     this.cart = [];
     this.activeEra = 'all';
     this.activeSort = 'featured';
     this.searchQuery = '';
-    this.selectedProvince = 'ON';
-    this.selectedPayMethod = 'cod';
+    this.heroIndex = 0;
+    this.selectedVariants = { 6: 'light-tan' };
+    this.qvProductId = null;
+    this.qvVariantId = null;
+    this.qvImgIdx = 0;
     this.init();
   }
 
   init() {
     this.loadCart();
+    this.renderHeroSpotlight();
     this.renderCatalog();
     this.setupEventListeners();
     this.updateCartUI();
-    this.renderHeroBox();
-
-    const heroPrice = document.getElementById('heroPrice');
-    if (heroPrice && PRODUCTS[0]) {
-      heroPrice.textContent = this.formatPrice(PRODUCTS[0].priceCAD);
-    }
 
     const params = new URLSearchParams(window.location.search);
     const addParam = parseInt(params.get('add'), 10);
-    if (!Number.isNaN(addParam) && PRODUCTS.some(p => p.id === addParam)) {
-      this.addToCart(addParam);
+    const colorParam = params.get('color') || undefined;
+    if (!Number.isNaN(addParam) && PRODUCTS.some((p) => p.id === addParam)) {
+      this.addToCart(addParam, colorParam);
       window.history.replaceState({}, '', window.location.pathname + window.location.hash);
     }
   }
 
-  renderBoxMedia(product, isHero = false) {
+  getProductVariant(product, explicitVariantId) {
+    if (!product.variants || !product.variants.length) return null;
+    const vid = explicitVariantId || this.selectedVariants[product.id] || product.variants[0].id;
+    return product.variants.find((v) => v.id === vid) || product.variants[0];
+  }
+
+  formatPrice(cadAmount) {
+    return `$${Number(cadAmount).toFixed(2)} CAD`;
+  }
+
+  renderBoxMedia(imgSrc, altText, isHero = false) {
     const heroClass = isHero ? 'hero-box-display' : '';
     return `
       <div class="real-box-display ${heroClass}">
-        <img src="box-${product.id}.jpg" alt="${product.title}" class="real-box-img" loading="lazy">
-        <div class="showcase-edge-sheen"></div>
-        <div class="corner-bracket top-left"></div>
-        <div class="corner-bracket top-right"></div>
-        <div class="corner-bracket bottom-left"></div>
-        <div class="corner-bracket bottom-right"></div>
+        <img src="${imgSrc}" alt="${altText.replace(/"/g, '&quot;')}" class="real-box-img" loading="${isHero ? 'eager' : 'lazy'}">
       </div>
     `;
   }
 
-  renderHeroBox() {
+  renderHeroSpotlight() {
+    const prodId = HERO_SPOTLIGHT_IDS[this.heroIndex] || 6;
+    const product = PRODUCTS.find((p) => p.id === prodId) || PRODUCTS[0];
+    const variant = this.getProductVariant(product);
+    const imgSrc = variant ? variant.image : product.image;
+
     const heroBox = document.getElementById('heroVisualBox');
-    if (heroBox && PRODUCTS[0]) {
-      heroBox.innerHTML = this.renderBoxMedia(PRODUCTS[0], true);
+    const heroBadge = document.getElementById('heroBadge');
+    const heroTitle = document.getElementById('heroTitle');
+    const heroSpecs = document.getElementById('heroSpecs');
+    const heroPrice = document.getElementById('heroPrice');
+    const heroBtn = document.getElementById('heroActionBtn');
+    const tabsEl = document.getElementById('heroSpotlightTabs');
+
+    if (heroBox) heroBox.innerHTML = this.renderBoxMedia(imgSrc, product.title, true);
+    if (heroBadge) heroBadge.textContent = product.badge.toUpperCase();
+    if (heroTitle) heroTitle.textContent = product.title;
+    if (heroSpecs) {
+      heroSpecs.innerHTML = `<span>${product.specPill}</span> &bull; <span>${product.category}</span> &bull; <span>In Stock</span>`;
+    }
+    if (heroPrice) heroPrice.textContent = this.formatPrice(product.priceCAD);
+    if (heroBtn) {
+      heroBtn.onclick = () => this.openQuickView(product.id);
+    }
+
+    if (tabsEl) {
+      tabsEl.innerHTML = HERO_SPOTLIGHT_IDS.map((id, idx) => {
+        const item = PRODUCTS.find((p) => p.id === id);
+        if (!item) return '';
+        return `
+          <button type="button" class="hero-tab-btn ${idx === this.heroIndex ? 'active' : ''}" onclick="app.setHeroIndex(${idx})">
+            <small>${item.specPill}</small>
+            <strong>${item.category}</strong>
+          </button>
+        `;
+      }).join('');
     }
   }
 
-  formatPrice(cadAmount) {
-    if (this.currency === 'USD') {
-      const usdAmount = cadAmount * this.exchangeRateUSD;
-      return `$${Math.round(usdAmount).toLocaleString('en-US')} USD`;
+  setHeroIndex(idx) {
+    this.heroIndex = idx;
+    this.renderHeroSpotlight();
+  }
+
+  selectCardVariant(productId, variantId, event) {
+    if (event) event.stopPropagation();
+    this.selectedVariants[productId] = variantId;
+    this.renderCatalog();
+    if (HERO_SPOTLIGHT_IDS[this.heroIndex] === productId) {
+      this.renderHeroSpotlight();
     }
-    return `$${cadAmount.toLocaleString('en-CA')} CAD`;
   }
 
   renderCatalog() {
@@ -259,16 +359,22 @@ class AppState {
     let items = [...PRODUCTS];
 
     if (this.activeEra !== 'all') {
-      items = items.filter(p => p.era === this.activeEra);
+      items = items.filter((p) => p.era === this.activeEra);
     }
 
     if (this.searchQuery.trim() !== '') {
       const q = this.searchQuery.toLowerCase();
-      items = items.filter(p =>
-        p.title.toLowerCase().includes(q) ||
-        p.subtitle.toLowerCase().includes(q) ||
-        p.desc.toLowerCase().includes(q)
-      );
+      items = items.filter((p) => {
+        const varNames = p.variants ? p.variants.map((v) => v.name).join(' ') : '';
+        return (
+          p.title.toLowerCase().includes(q) ||
+          p.subtitle.toLowerCase().includes(q) ||
+          p.category.toLowerCase().includes(q) ||
+          p.desc.toLowerCase().includes(q) ||
+          p.sku.toLowerCase().includes(q) ||
+          varNames.toLowerCase().includes(q)
+        );
+      });
     }
 
     if (this.activeSort === 'price-desc') {
@@ -280,35 +386,64 @@ class AppState {
     if (items.length === 0) {
       grid.innerHTML = `
         <div style="grid-column: 1 / -1; text-align: center; padding: 60px 20px; color: var(--text-dim);">
-          <h3>No Mystery Boxes Matching Query</h3>
-          <p style="margin-top: 8px;">Try clearing search keywords or selecting 'All Tiers'</p>
+          <h3>No Toys Matching Your Search</h3>
+          <p style="margin-top: 8px;">Try clearing your search or selecting 'All Products'.</p>
         </div>
       `;
       return;
     }
 
-    grid.innerHTML = items.map(p => {
-      const tierLabel = TIER_LABELS[p.era] || 'Starter';
-      return `
+    grid.innerHTML = items
+      .map((p) => {
+        const variant = this.getProductVariant(p);
+        const activeImg = variant ? variant.image : p.image;
+        const activeVariantId = variant ? variant.id : '';
+        const pageHref = variant ? `product-${p.id}.html?color=${variant.id}` : `product-${p.id}.html`;
+        const eraLabel = ERA_LABELS[p.era] || 'Toys';
+
+        const swatchesHtml =
+          p.variants && p.variants.length
+            ? `
+          <div class="color-swatches-row" onclick="event.stopPropagation()">
+            ${p.variants
+              .map(
+                (v) => `
+              <button
+                type="button"
+                class="swatch-btn ${v.id === activeVariantId ? 'active' : ''}"
+                style="background-color: ${v.hex};"
+                title="${v.name}"
+                aria-label="Select ${v.name}"
+                onclick="app.selectCardVariant(${p.id}, '${v.id}', event)"
+              ></button>`
+              )
+              .join('')}
+            <span class="swatch-label">${variant ? variant.name : ''}</span>
+          </div>`
+            : '';
+
+        return `
       <div class="product-card" data-id="${p.id}">
         <div class="card-top-badges">
-          <span class="era-badge">${tierLabel} Tier</span>
-          <span class="location-badge">Ships from Canada</span>
+          <span class="era-badge">${eraLabel}</span>
+          <span class="location-badge">Free Canada Shipping</span>
         </div>
 
         <div class="card-image-box" onclick="app.openQuickView(${p.id})">
-          ${this.renderBoxMedia(p)}
-          <span class="showcase-overlay-tag">Cash on Delivery</span>
+          ${this.renderBoxMedia(activeImg, variant ? `${p.title} — ${variant.name}` : p.title)}
+          <span class="showcase-overlay-tag">${p.specPill}</span>
         </div>
 
         <div class="card-body">
-          <h3 class="card-title" onclick="app.openQuickView(${p.id})">${p.title}</h3>
+          <h3 class="card-title"><a href="${pageHref}" style="color: inherit; text-decoration: none;">${p.title}</a></h3>
 
           <div class="card-specs-list">
-            <span class="spec-pill">Mystery Box</span>
-            <span class="spec-pill">Contents Vary</span>
-            <span class="spec-pill">Cash on Delivery</span>
+            <span class="spec-pill">${p.badge}</span>
+            <span class="spec-pill">Ages 3+</span>
+            <span class="spec-pill">In Stock</span>
           </div>
+
+          ${swatchesHtml}
 
           <p class="card-desc">${p.desc}</p>
 
@@ -319,138 +454,222 @@ class AppState {
             </div>
             <div class="meta-col" style="text-align: right;">
               <span>Shipping:</span>
-              <strong>Free in Canada</strong>
+              <strong>Free ($0 CAD)</strong>
             </div>
           </div>
 
           <div class="card-footer">
             <div class="card-price-group">
               <div class="c-price">${this.formatPrice(p.priceCAD)}</div>
-              <div class="c-cur">Free shipping &bull; Pay on delivery</div>
+              <div class="c-cur">No GST/HST &bull; Free shipping</div>
             </div>
 
             <div class="card-actions">
-              <button class="btn-inspect" onclick="app.openQuickView(${p.id})">Details</button>
-              <button class="btn btn-gold btn-sm" onclick="app.quickAddToCart(${p.id})">Add to Cart</button>
+              <button type="button" class="btn-inspect" onclick="app.openQuickView(${p.id})">Details</button>
+              <button type="button" class="btn btn-gold btn-sm" onclick="app.addToCart(${p.id}, '${activeVariantId}')">Add to Cart</button>
             </div>
           </div>
         </div>
-      </div>
-    `;
-    }).join('');
+      </div>`;
+      })
+      .join('');
   }
 
   openQuickView(productId) {
-    const product = PRODUCTS.find(p => p.id === productId);
+    const product = PRODUCTS.find((p) => p.id === productId);
     if (!product) return;
+    const variant = this.getProductVariant(product);
+    this.qvProductId = productId;
+    this.qvVariantId = variant ? variant.id : null;
+    this.qvImgIdx = 0;
+    this.renderQuickView();
+    document.getElementById('productModal')?.classList.add('open');
+  }
 
-    const modal = document.getElementById('productModal');
+  selectQvVariant(variantId) {
+    this.qvVariantId = variantId;
+    this.qvImgIdx = 0;
+    if (this.qvProductId) {
+      this.selectedVariants[this.qvProductId] = variantId;
+      this.renderCatalog();
+    }
+    this.renderQuickView();
+  }
+
+  selectQvImage(idx) {
+    this.qvImgIdx = idx;
+    this.renderQuickView();
+  }
+
+  renderQuickView() {
+    const product = PRODUCTS.find((p) => p.id === this.qvProductId);
     const content = document.getElementById('modalContent');
+    if (!product || !content) return;
+
+    const variant = this.getProductVariant(product, this.qvVariantId);
+    const gallery = variant ? variant.gallery : product.gallery;
+    const activeImg = gallery[this.qvImgIdx] || (variant ? variant.image : product.image);
+    const activeSku = variant ? variant.sku : product.sku;
+    const activeVariantId = variant ? variant.id : '';
+    const pageHref = variant ? `product-${product.id}.html?color=${variant.id}` : `product-${product.id}.html`;
+
+    const thumbsHtml =
+      gallery.length > 1
+        ? `<div class="thumb-strip">
+            ${gallery
+              .map(
+                (src, i) => `
+              <button type="button" class="thumb-btn ${i === this.qvImgIdx ? 'active' : ''}" onclick="app.selectQvImage(${i})" aria-label="View photo ${i + 1}">
+                <img src="${src}" alt="">
+              </button>`
+              )
+              .join('')}
+           </div>`
+        : '';
+
+    const variantPillsHtml =
+      product.variants && product.variants.length
+        ? `
+      <div style="margin: 12px 0 4px;">
+        <div style="font-size: 0.78rem; color: var(--text-muted); font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em;">
+          Colour: <span style="color: var(--gold-light);">${variant ? variant.name : ''}</span>
+        </div>
+        <div class="swatch-pill-row">
+          ${product.variants
+            .map(
+              (v) => `
+            <button type="button" class="swatch-pill ${v.id === activeVariantId ? 'active' : ''}" onclick="app.selectQvVariant('${v.id}')">
+              <span class="swatch-pill-dot" style="background-color: ${v.hex};"></span>
+              <span>${v.name}</span>
+            </button>`
+            )
+            .join('')}
+        </div>
+      </div>`
+        : '';
 
     content.innerHTML = `
       <div class="quickview-grid">
         <div class="qv-image-box">
-          <div style="width: 100%; max-width: 320px;">
-            ${this.renderBoxMedia(product, true)}
+          <div style="width: 100%; max-width: 340px;">
+            ${this.renderBoxMedia(activeImg, product.title, true)}
           </div>
+          ${thumbsHtml}
         </div>
 
         <div class="qv-details">
           <h3>${product.title}</h3>
-          <p style="color: var(--text-dim); font-size: 0.85rem; margin-bottom: 12px;">${product.subtitle}</p>
+          <p style="color: var(--text-dim); font-size: 0.85rem; margin-bottom: 10px;">${product.subtitle} &bull; SKU ${activeSku}</p>
 
-          <div class="qv-price">${this.formatPrice(product.priceCAD)}</div>
+          <div class="qv-price">${this.formatPrice(product.priceCAD)} <span style="font-size: 0.78rem; color: var(--text-muted); font-weight: 500;">&bull; No GST/HST</span></div>
+
+          ${variantPillsHtml}
+
+          <p style="color: #cbd5e1; font-size: 0.9rem; line-height: 1.65; margin-bottom: 14px;">${product.desc}</p>
 
           <table class="qv-specs-table">
             <tbody>
               <tr>
-                <td>Contents</td>
-                <td>${product.desc}</td>
+                <td>What's Included</td>
+                <td>${product.contents.join(' • ')}</td>
               </tr>
               <tr>
                 <td>Payment</td>
-                <td>Cash on delivery (pay the courier when your order arrives)</td>
+                <td>Cash on Delivery across Canada ($0 upfront, $0 COD fee)</td>
               </tr>
               <tr>
                 <td>Shipping</td>
-                <td>Free, Canada only (1-3 business days processing, 3-8 business days transit)</td>
+                <td>Free Standard Canada Shipping (1&ndash;3 days handling, 3&ndash;8 days transit)</td>
               </tr>
               <tr>
                 <td>Returns</td>
-                <td>Refuse unopened box at delivery or return unopened within 14 days</td>
+                <td>14-day mail returns to Ottawa, ON ($0 restocking fee; 5-day e-Transfer refund)</td>
               </tr>
             </tbody>
           </table>
 
-          <div style="display: flex; gap: 12px; margin-top: 20px; flex-wrap: wrap;">
-            <button class="btn btn-primary" style="flex: 1;" onclick="app.addToCart(${product.id}); app.closeQuickView();">
-              Add to Cart
+          <div style="display: flex; gap: 12px; margin-top: 18px; flex-wrap: wrap;">
+            <button type="button" class="btn btn-primary" style="flex: 1;" onclick="app.addToCart(${product.id}, '${activeVariantId}'); app.closeQuickView();">
+              Add to Cart &bull; ${this.formatPrice(product.priceCAD)}
             </button>
-            <a class="btn btn-secondary" href="product-${product.id}.html">Full product page</a>
+            <a class="btn btn-secondary" href="${pageHref}">Full Product Page</a>
           </div>
         </div>
       </div>
     `;
-
-    modal.classList.add('open');
   }
 
   closeQuickView() {
-    const modal = document.getElementById('productModal');
-    if (modal) modal.classList.remove('open');
+    document.getElementById('productModal')?.classList.remove('open');
   }
 
-  addToCart(productId) {
-    const existing = this.cart.find(item => item.id === productId);
+  getCartKey(productId, variantId) {
+    return `${productId}:${variantId || 'default'}`;
+  }
+
+  addToCart(productId, variantId) {
+    const product = PRODUCTS.find((p) => p.id === productId);
+    if (!product) return;
+    const variant = this.getProductVariant(product, variantId);
+    const resolvedVariantId = variant ? variant.id : '';
+    const key = this.getCartKey(productId, resolvedVariantId);
+
+    const existing = this.cart.find((item) => item.key === key);
     if (existing) {
       existing.quantity += 1;
     } else {
-      const product = PRODUCTS.find(p => p.id === productId);
-      if (product) {
-        this.cart.push({ ...product, quantity: 1 });
-      }
+      this.cart.push({
+        key,
+        id: product.id,
+        sku: variant ? variant.sku : product.sku,
+        title: product.title,
+        era: product.era,
+        priceCAD: product.priceCAD,
+        image: variant ? variant.image : product.image,
+        variantId: resolvedVariantId,
+        variantName: variant ? variant.name : '',
+        quantity: 1
+      });
     }
     this.saveCart();
     this.updateCartUI();
     this.openCart();
   }
 
-  quickAddToCart(productId) {
-    this.addToCart(productId);
-  }
-
-  removeFromCart(productId) {
-    this.cart = this.cart.filter(item => item.id !== productId);
+  removeFromCart(cartKey) {
+    this.cart = this.cart.filter((item) => item.key !== cartKey);
     this.saveCart();
     this.updateCartUI();
   }
 
-  updateQuantity(productId, delta) {
-    const item = this.cart.find(i => i.id === productId);
-    if (item) {
-      item.quantity += delta;
-      if (item.quantity <= 0) {
-        this.removeFromCart(productId);
-        return;
-      }
-      this.saveCart();
-      this.updateCartUI();
+  updateQuantity(cartKey, delta) {
+    const item = this.cart.find((i) => i.key === cartKey);
+    if (!item) return;
+    item.quantity += delta;
+    if (item.quantity <= 0) {
+      this.removeFromCart(cartKey);
+      return;
     }
+    this.saveCart();
+    this.updateCartUI();
   }
 
   saveCart() {
     try {
-      localStorage.setItem('northvaults_cart_v2', JSON.stringify(this.cart));
+      localStorage.setItem('northvaults_ca_cart_v3', JSON.stringify(this.cart));
     } catch (e) {
-      // Local storage fallback
+      // ignore storage errors
     }
   }
 
   loadCart() {
     try {
-      const saved = localStorage.getItem('northvaults_cart_v2');
+      const saved = localStorage.getItem('northvaults_ca_cart_v3');
       if (saved) {
-        this.cart = JSON.parse(saved);
+        const parsed = JSON.parse(saved);
+        if (Array.isArray(parsed)) {
+          this.cart = parsed.filter((i) => PRODUCTS.some((p) => p.id === i.id));
+        }
       }
     } catch (e) {
       this.cart = [];
@@ -458,34 +677,20 @@ class AppState {
   }
 
   openCart() {
-    const overlay = document.getElementById('cartOverlay');
-    if (overlay) overlay.classList.add('open');
+    document.getElementById('cartOverlay')?.classList.add('open');
   }
 
   closeCart() {
-    const overlay = document.getElementById('cartOverlay');
-    if (overlay) overlay.classList.remove('open');
-  }
-
-  updateProvinceTax() {
-    const select = document.getElementById('provinceTaxSelect');
-    if (select) {
-      this.selectedProvince = select.value;
-      this.updateCartUI();
-    }
+    document.getElementById('cartOverlay')?.classList.remove('open');
   }
 
   getCalculations() {
-    const subtotal = this.cart.reduce((sum, item) => sum + (item.priceCAD * item.quantity), 0);
-    const provConfig = PROVINCIAL_TAX_RATES[this.selectedProvince] || PROVINCIAL_TAX_RATES['ON'];
-    const tax = subtotal * provConfig.rate;
-    const grandTotal = subtotal + tax;
-
+    const subtotal = this.cart.reduce((sum, item) => sum + item.priceCAD * item.quantity, 0);
     return {
       subtotal,
-      tax,
-      grandTotal,
-      taxLabel: `Estimated Tax (${provConfig.label}):`
+      shipping: 0,
+      tax: 0,
+      grandTotal: subtotal
     };
   }
 
@@ -496,20 +701,16 @@ class AppState {
     const drawerItemCountEl = document.getElementById('drawerItemCount');
     const container = document.getElementById('cartItemsContainer');
 
-    const { subtotal, tax, grandTotal, taxLabel } = this.getCalculations();
+    const { subtotal, grandTotal } = this.getCalculations();
 
     if (cartCountEl) cartCountEl.textContent = totalCount;
     if (drawerItemCountEl) drawerItemCountEl.textContent = `${totalCount} item${totalCount === 1 ? '' : 's'}`;
     if (navTotalEl) navTotalEl.textContent = this.formatPrice(subtotal);
 
     const subtotalEl = document.getElementById('cartSubtotal');
-    const taxLabelEl = document.getElementById('taxLabel');
-    const taxEl = document.getElementById('cartTax');
     const grandTotalEl = document.getElementById('cartGrandTotal');
 
     if (subtotalEl) subtotalEl.textContent = this.formatPrice(subtotal);
-    if (taxLabelEl) taxLabelEl.textContent = taxLabel;
-    if (taxEl) taxEl.textContent = this.formatPrice(tax);
     if (grandTotalEl) grandTotalEl.textContent = this.formatPrice(grandTotal);
 
     if (container) {
@@ -522,8 +723,8 @@ class AppState {
               <path d="M16 10a4 4 0 0 1-8 0"></path>
             </svg>
             <p>Your cart is empty</p>
-            <button class="btn btn-secondary btn-sm" style="margin-top: 14px;" onclick="app.closeCart()">
-              Browse Mystery Boxes
+            <button type="button" class="btn btn-secondary btn-sm" style="margin-top: 14px;" onclick="app.closeCart()">
+              Browse Toys &amp; Plush
             </button>
           </div>
         `;
@@ -533,24 +734,29 @@ class AppState {
         const checkoutBtn = document.getElementById('checkoutBtn');
         if (checkoutBtn) checkoutBtn.disabled = false;
 
-        container.innerHTML = this.cart.map(item => {
-          const tierLabel = TIER_LABELS[item.era] || 'Starter';
-          return `
+        container.innerHTML = this.cart
+          .map(
+            (item) => `
           <div class="cart-item-row">
             <div class="cart-item-img">
-              <img src="box-${item.id}.jpg" class="cart-mini-box-img" alt="${item.title}">
+              <img src="${item.image}" class="cart-mini-box-img" alt="${item.title.replace(/"/g, '&quot;')}">
             </div>
             <div>
-              <div class="cart-item-title">${item.title}</div>
-              <div class="cart-item-sub">Qty: ${item.quantity} &bull; ${tierLabel} Tier &bull; Cash on Delivery</div>
-              <div class="cart-item-price">${this.formatPrice(item.priceCAD * item.quantity)}</div>
+              <div class="cart-item-title">${item.title}${item.variantName ? ` — ${item.variantName}` : ''}</div>
+              <div class="cart-item-sub">SKU ${item.sku} &bull; Cash on Delivery</div>
+              <div style="display: flex; align-items: center; gap: 10px; margin-top: 6px;">
+                <button type="button" style="background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15); color: #fff; width: 24px; height: 24px; border-radius: 6px; cursor: pointer;" onclick="app.updateQuantity('${item.key}', -1)" aria-label="Decrease quantity">&minus;</button>
+                <span style="font-size: 0.82rem; font-weight: 700; color: #fff;">${item.quantity}</span>
+                <button type="button" style="background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15); color: #fff; width: 24px; height: 24px; border-radius: 6px; cursor: pointer;" onclick="app.updateQuantity('${item.key}', 1)" aria-label="Increase quantity">+</button>
+                <span class="cart-item-price" style="margin-top: 0; margin-left: auto;">${this.formatPrice(item.priceCAD * item.quantity)}</span>
+              </div>
             </div>
-            <button class="cart-item-remove" onclick="app.removeFromCart(${item.id})" aria-label="Remove item">
+            <button type="button" class="cart-item-remove" onclick="app.removeFromCart('${item.key}')" aria-label="Remove item">
               &times;
             </button>
-          </div>
-        `;
-        }).join('');
+          </div>`
+          )
+          .join('');
       }
     }
   }
@@ -560,38 +766,37 @@ class AppState {
     this.closeCart();
 
     const checkoutModal = document.getElementById('checkoutModal');
-    const { subtotal, tax, grandTotal } = this.getCalculations();
-
-    const provConfig = PROVINCIAL_TAX_RATES[this.selectedProvince] || PROVINCIAL_TAX_RATES['ON'];
-    const provDisplay = document.getElementById('chkProvinceDisplay');
-    if (provDisplay) provDisplay.value = `${provConfig.name} (${this.selectedProvince})`;
+    const { subtotal, grandTotal } = this.getCalculations();
+    const estRange = getEstimatedDeliveryRange();
 
     const chkSubtotal = document.getElementById('chkSubtotal');
-    const chkTax = document.getElementById('chkTax');
     const chkFinalTotal = document.getElementById('chkFinalTotal');
     const chkBtnTotal = document.getElementById('chkBtnTotal');
+    const chkEstDelivery = document.getElementById('chkEstDelivery');
     const chkItemsList = document.getElementById('chkItemsList');
 
     if (chkSubtotal) chkSubtotal.textContent = this.formatPrice(subtotal);
-    if (chkTax) chkTax.textContent = this.formatPrice(tax);
     if (chkFinalTotal) chkFinalTotal.textContent = this.formatPrice(grandTotal);
     if (chkBtnTotal) chkBtnTotal.textContent = this.formatPrice(grandTotal);
+    if (chkEstDelivery) chkEstDelivery.textContent = estRange;
 
     if (chkItemsList) {
-      chkItemsList.innerHTML = this.cart.map(i => `
+      chkItemsList.innerHTML = this.cart
+        .map(
+          (i) => `
         <div class="chk-item-mini-row">
-          <span>${i.quantity}x ${i.title}</span>
+          <span>${i.quantity}x ${i.title}${i.variantName ? ` (${i.variantName})` : ''}</span>
           <span>${this.formatPrice(i.priceCAD * i.quantity)}</span>
-        </div>
-      `).join('');
+        </div>`
+        )
+        .join('');
     }
 
-    if (checkoutModal) checkoutModal.classList.add('open');
+    checkoutModal?.classList.add('open');
   }
 
   closeCheckout() {
-    const checkoutModal = document.getElementById('checkoutModal');
-    if (checkoutModal) checkoutModal.classList.remove('open');
+    document.getElementById('checkoutModal')?.classList.remove('open');
   }
 
   async processOrder(e) {
@@ -604,19 +809,25 @@ class AppState {
     const address = document.getElementById('chkAddress')?.value.trim() || '';
     const city = document.getElementById('chkCity')?.value.trim() || '';
     const postal = document.getElementById('chkPostal')?.value.trim() || '';
-    const province = this.selectedProvince || 'ON';
+    const province = document.getElementById('chkProvince')?.value || 'ON';
 
-    const { subtotal, tax, grandTotal } = this.getCalculations();
+    const { subtotal, grandTotal } = this.getCalculations();
+    const estRange = getEstimatedDeliveryRange();
     const orderRef = 'NV-CA-' + Math.floor(1000000 + Math.random() * 9000000);
     const itemsText = this.cart
-      .map(i => `${i.quantity}x ${i.title} (${this.formatPrice(i.priceCAD * i.quantity)})`)
+      .map(
+        (i) =>
+          `${i.quantity}x ${i.title}${i.variantName ? ` — ${i.variantName}` : ''} [${i.sku}] (${this.formatPrice(
+            i.priceCAD * i.quantity
+          )})`
+      )
       .join('; ');
 
     const submitBtn = document.getElementById('submitOrderBtn');
     const originalBtnHTML = submitBtn ? submitBtn.innerHTML : '';
     if (submitBtn) {
       submitBtn.disabled = true;
-      submitBtn.textContent = 'Placing Order...';
+      submitBtn.textContent = 'Submitting Order...';
     }
 
     try {
@@ -624,10 +835,10 @@ class AppState {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
-          'Accept': 'application/json'
+          Accept: 'application/json'
         },
         body: JSON.stringify({
-          _subject: `New COD order ${orderRef}`,
+          _subject: `New NorthVaults COD order ${orderRef}`,
           _template: 'table',
           order_ref: orderRef,
           name,
@@ -636,7 +847,9 @@ class AppState {
           address: `${address}, ${city}, ${province} ${postal}, Canada`,
           items: itemsText,
           subtotal: this.formatPrice(subtotal),
-          tax: this.formatPrice(tax),
+          shipping: '$0.00 CAD (Free Standard Canada Shipping)',
+          tax: '$0.00 CAD (Small Supplier — No GST/HST)',
+          estimated_delivery: estRange,
           total_due_on_delivery: this.formatPrice(grandTotal)
         })
       });
@@ -651,14 +864,16 @@ class AppState {
       const successModal = document.getElementById('successModal');
       const successRef = document.getElementById('successRef');
       const successAmount = document.getElementById('successAmount');
+      const successEst = document.getElementById('successEstDelivery');
       const successInstructions = document.getElementById('successPaymentInstructions');
 
       if (successRef) successRef.textContent = orderRef;
       if (successAmount) successAmount.textContent = this.formatPrice(grandTotal);
+      if (successEst) successEst.textContent = estRange;
       if (successInstructions) {
         successInstructions.innerHTML = `
           <strong>Cash on Delivery Instructions:</strong><br>
-          Pay <strong>${this.formatPrice(grandTotal)}</strong> in cash to the courier on delivery. We'll email you a confirmation with your tracking number within 1&ndash;3 business days.
+          Pay exactly <strong>${this.formatPrice(grandTotal)}</strong> upon arrival via Canada Post Collect on Delivery / tracked Canadian courier ($0 shipping, $0 GST/HST, $0 COD fee). We will email your tracking number within 1&ndash;3 business days.
         `;
       }
 
@@ -667,7 +882,7 @@ class AppState {
       this.saveCart();
       this.updateCartUI();
 
-      if (successModal) successModal.classList.add('open');
+      successModal?.classList.add('open');
     } catch (err) {
       alert('We could not submit your order right now. Please try again or reach us via the Contact page.');
     } finally {
@@ -679,28 +894,10 @@ class AppState {
   }
 
   closeSuccessModal() {
-    const successModal = document.getElementById('successModal');
-    if (successModal) successModal.classList.remove('open');
-  }
-
-  setCurrency(curr) {
-    this.currency = curr;
-    document.getElementById('currency-cad')?.classList.toggle('active', curr === 'CAD');
-    document.getElementById('currency-usd')?.classList.toggle('active', curr === 'USD');
-
-    const heroPrice = document.getElementById('heroPrice');
-    if (heroPrice && PRODUCTS[0]) {
-      heroPrice.textContent = this.formatPrice(PRODUCTS[0].priceCAD);
-    }
-
-    this.renderCatalog();
-    this.updateCartUI();
+    document.getElementById('successModal')?.classList.remove('open');
   }
 
   setupEventListeners() {
-    document.getElementById('currency-cad')?.addEventListener('click', () => this.setCurrency('CAD'));
-    document.getElementById('currency-usd')?.addEventListener('click', () => this.setCurrency('USD'));
-
     document.getElementById('openCartBtn')?.addEventListener('click', () => this.openCart());
     document.getElementById('closeCartBtn')?.addEventListener('click', () => this.closeCart());
     document.getElementById('cartOverlay')?.addEventListener('click', (e) => {
@@ -713,9 +910,9 @@ class AppState {
     });
 
     const eraChips = document.querySelectorAll('#eraFilterChips .chip');
-    eraChips.forEach(chip => {
+    eraChips.forEach((chip) => {
       chip.addEventListener('click', () => {
-        eraChips.forEach(c => c.classList.remove('active'));
+        eraChips.forEach((c) => c.classList.remove('active'));
         chip.classList.add('active');
         this.activeEra = chip.dataset.era;
         this.renderCatalog();
@@ -732,11 +929,11 @@ class AppState {
       this.renderCatalog();
     });
 
-    document.querySelectorAll('.faq-question').forEach(btn => {
+    document.querySelectorAll('.faq-question').forEach((btn) => {
       btn.addEventListener('click', () => {
         const item = btn.parentElement;
         const isActive = item.classList.contains('active');
-        document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+        document.querySelectorAll('.faq-item').forEach((i) => i.classList.remove('active'));
         if (!isActive) item.classList.add('active');
       });
     });
@@ -745,7 +942,7 @@ class AppState {
   filterEra(era) {
     this.activeEra = era;
     const chips = document.querySelectorAll('#eraFilterChips .chip');
-    chips.forEach(c => {
+    chips.forEach((c) => {
       c.classList.toggle('active', c.dataset.era === era);
     });
     this.renderCatalog();

@@ -1,366 +1,268 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">
   <channel>
-    <title>NorthVaults Trading Card Mystery Boxes</title>
+    <title>NorthVaults — Building Blocks &amp; Giant Plush Teddy Bears (Canada)</title>
     <link>https://northvaults.shop</link>
-    <description>Trading card mystery boxes shipped across Canada with Cash on Delivery.</description>
+    <description>Educational building-block sets and oversized 91–100 cm plush teddy bears shipped across Canada with Free Standard Canada Shipping and Cash on Delivery.</description>
     <item>
-      <g:id>NV-MB-1</g:id>
-      <g:title>Crimson Phoenix Trading Card Mystery Box</g:title>
-      <g:description>Crimson and burnished-gold box featuring our fiery phoenix packaging artwork. Each box contains an assortment of trading cards (may include singles and/or booster packs from various sets and eras). Contents vary; no specific card, set, rarity or value is guaranteed. These are NorthVaults-packed mystery boxes — not original manufacturer factory-sealed products. Not affiliated with or endorsed by any trading card game publisher. Box artwork shown is our packaging design.</g:description>
+      <g:id>NV-BB-101</g:id>
+      <g:title>200-Piece Classic Building Blocks Set — Primary Colours</g:title>
+      <g:description>A colourful 200-piece assortment of classic interlocking building bricks in bright primary red, blue, yellow, and green. Precision-moulded for a secure clutch that holds firmly during play while staying easy for small hands to assemble and take apart.</g:description>
       <g:link>https://northvaults.shop/product-1.html</g:link>
-      <g:image_link>https://northvaults.shop/box-1.jpg</g:image_link>
+      <g:image_link>https://northvaults.shop/images/nv-bb-101-1.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>189.00 CAD</g:price>
+      <g:price>39.00 CAD</g:price>
       <g:condition>new</g:condition>
       <g:brand>NorthVaults</g:brand>
+      <g:mpn>NV-BB-101</g:mpn>
+      <g:color>Multicolour</g:color>
       <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>Toys &amp; Games &gt; Games &gt; Card Games</g:google_product_category>
-      <g:product_type>Trading Card Mystery Boxes &gt; Starter</g:product_type>
+      <g:google_product_category>Toys &amp; Games &gt; Toys &gt; Building Toys</g:google_product_category>
+      <g:product_type>Building Blocks &gt; Classic Bricks</g:product_type>
       <g:shipping>
         <g:country>CA</g:country>
+        <g:service>Free Standard Canada Shipping</g:service>
         <g:price>0.00 CAD</g:price>
       </g:shipping>
     </item>
     <item>
-      <g:id>NV-MB-2</g:id>
-      <g:title>Sapphire Serpent Trading Card Mystery Box</g:title>
-      <g:description>Cobalt-blue and silver box featuring our sapphire crystal and serpent packaging artwork. Each box contains an assortment of trading cards (may include singles and/or booster packs from various sets and eras). Contents vary; no specific card, set, rarity or value is guaranteed. These are NorthVaults-packed mystery boxes — not original manufacturer factory-sealed products. Not affiliated with or endorsed by any trading card game publisher. Box artwork shown is our packaging design.</g:description>
+      <g:id>NV-BB-102</g:id>
+      <g:title>90-Piece Large Alphabet &amp; Number Learning Blocks with Carry Case</g:title>
+      <g:description>An all-in-one early learning building set designed for preschoolers and young builders. Includes 42 large printed blocks featuring letters A–Z, numbers 0–9, and colour words, plus 48 solid-colour big blocks and 50 guided activity cards packed inside a portable blue carry case with a built-in baseplate lid.</g:description>
       <g:link>https://northvaults.shop/product-2.html</g:link>
-      <g:image_link>https://northvaults.shop/box-2.jpg?v=2</g:image_link>
+      <g:image_link>https://northvaults.shop/images/nv-bb-102-1.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>215.00 CAD</g:price>
+      <g:price>49.00 CAD</g:price>
       <g:condition>new</g:condition>
       <g:brand>NorthVaults</g:brand>
+      <g:mpn>NV-BB-102</g:mpn>
+      <g:color>Multicolour</g:color>
       <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>Toys &amp; Games &gt; Games &gt; Card Games</g:google_product_category>
-      <g:product_type>Trading Card Mystery Boxes &gt; Starter</g:product_type>
+      <g:google_product_category>Toys &amp; Games &gt; Toys &gt; Building Toys</g:google_product_category>
+      <g:product_type>Building Blocks &gt; Educational Blocks</g:product_type>
       <g:shipping>
         <g:country>CA</g:country>
+        <g:service>Free Standard Canada Shipping</g:service>
         <g:price>0.00 CAD</g:price>
       </g:shipping>
     </item>
     <item>
-      <g:id>NV-MB-3</g:id>
-      <g:title>Emerald Forest Spirit Trading Card Mystery Box</g:title>
-      <g:description>Emerald-green and bronze box featuring our woodland spirit packaging artwork. Each box contains an assortment of trading cards (may include singles and/or booster packs from various sets and eras). Contents vary; no specific card, set, rarity or value is guaranteed. These are NorthVaults-packed mystery boxes — not original manufacturer factory-sealed products. Not affiliated with or endorsed by any trading card game publisher. Box artwork shown is our packaging design.</g:description>
+      <g:id>NV-BB-103</g:id>
+      <g:title>97-Piece Large Building Blocks Set with Orange Carry Case</g:title>
+      <g:description>Bright, chunky large building blocks stored neatly in a sturdy orange carry case whose front panel doubles as a vertical building baseplate. Ideal for spelling names, building letters, hearts, towers, and imaginative shapes at home or on the go.</g:description>
       <g:link>https://northvaults.shop/product-3.html</g:link>
-      <g:image_link>https://northvaults.shop/box-3.jpg</g:image_link>
+      <g:image_link>https://northvaults.shop/images/nv-bb-103-1.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>249.00 CAD</g:price>
+      <g:price>45.00 CAD</g:price>
       <g:condition>new</g:condition>
       <g:brand>NorthVaults</g:brand>
+      <g:mpn>NV-BB-103</g:mpn>
+      <g:color>Multicolour</g:color>
       <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>Toys &amp; Games &gt; Games &gt; Card Games</g:google_product_category>
-      <g:product_type>Trading Card Mystery Boxes &gt; Starter</g:product_type>
+      <g:google_product_category>Toys &amp; Games &gt; Toys &gt; Building Toys</g:google_product_category>
+      <g:product_type>Building Blocks &gt; Large Blocks</g:product_type>
       <g:shipping>
         <g:country>CA</g:country>
+        <g:service>Free Standard Canada Shipping</g:service>
         <g:price>0.00 CAD</g:price>
       </g:shipping>
     </item>
     <item>
-      <g:id>NV-MB-4</g:id>
-      <g:title>Amethyst Arcane Trading Card Mystery Box</g:title>
-      <g:description>Royal-purple prism box featuring our floating amethyst crystal obelisk packaging artwork. Each box contains an assortment of trading cards (may include singles and/or booster packs from various sets and eras). Contents vary; no specific card, set, rarity or value is guaranteed. These are NorthVaults-packed mystery boxes — not original manufacturer factory-sealed products. Not affiliated with or endorsed by any trading card game publisher. Box artwork shown is our packaging design.</g:description>
+      <g:id>NV-BB-104</g:id>
+      <g:title>204-Piece Large Building Blocks Set — 4 Classic Colours</g:title>
+      <g:description>A generous 204-piece bulk pack of oversized building blocks in four timeless primary colours (red, blue, yellow, and green). Designed for open-ended family play, classrooms, and playrooms with a balanced ratio of 2×2 squares, 2×4 rectangles, and tall 1×2 pillars.</g:description>
       <g:link>https://northvaults.shop/product-4.html</g:link>
-      <g:image_link>https://northvaults.shop/box-4.jpg</g:image_link>
+      <g:image_link>https://northvaults.shop/images/nv-bb-104-1.jpg</g:image_link>
+      <g:additional_image_link>https://northvaults.shop/images/nv-bb-104-2.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>279.00 CAD</g:price>
+      <g:price>69.00 CAD</g:price>
       <g:condition>new</g:condition>
       <g:brand>NorthVaults</g:brand>
+      <g:mpn>NV-BB-104</g:mpn>
+      <g:color>Red / Blue / Yellow / Green</g:color>
       <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>Toys &amp; Games &gt; Games &gt; Card Games</g:google_product_category>
-      <g:product_type>Trading Card Mystery Boxes &gt; Starter</g:product_type>
+      <g:google_product_category>Toys &amp; Games &gt; Toys &gt; Building Toys</g:google_product_category>
+      <g:product_type>Building Blocks &gt; Bulk Brick Pack</g:product_type>
       <g:shipping>
         <g:country>CA</g:country>
+        <g:service>Free Standard Canada Shipping</g:service>
         <g:price>0.00 CAD</g:price>
       </g:shipping>
     </item>
     <item>
-      <g:id>NV-MB-5</g:id>
-      <g:title>Amber Storm Bird Trading Card Mystery Box</g:title>
-      <g:description>Amber-yellow and copper box featuring our storm-bird and lightning crystal packaging artwork. Each box contains an assortment of trading cards (may include singles and/or booster packs from various sets and eras). Contents vary; no specific card, set, rarity or value is guaranteed. These are NorthVaults-packed mystery boxes — not original manufacturer factory-sealed products. Not affiliated with or endorsed by any trading card game publisher. Box artwork shown is our packaging design.</g:description>
+      <g:id>NV-BB-105</g:id>
+      <g:title>204-Piece Large Building Blocks Set — 12 Rainbow Colours</g:title>
+      <g:description>Expand creative play with 204 large interlocking building blocks across 12 vivid colours — including red, blue, yellow, green, orange, pink, purple, white, grey, black, brown, and translucent clear bricks. Great for solo builds, sibling projects, and screen-free play.</g:description>
       <g:link>https://northvaults.shop/product-5.html</g:link>
-      <g:image_link>https://northvaults.shop/box-5.jpg</g:image_link>
+      <g:image_link>https://northvaults.shop/images/nv-bb-105-1.jpg</g:image_link>
+      <g:additional_image_link>https://northvaults.shop/images/nv-bb-105-2.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>299.00 CAD</g:price>
+      <g:price>75.00 CAD</g:price>
       <g:condition>new</g:condition>
       <g:brand>NorthVaults</g:brand>
+      <g:mpn>NV-BB-105</g:mpn>
+      <g:color>Multicolour (12 Colours)</g:color>
       <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>Toys &amp; Games &gt; Games &gt; Card Games</g:google_product_category>
-      <g:product_type>Trading Card Mystery Boxes &gt; Collector</g:product_type>
+      <g:google_product_category>Toys &amp; Games &gt; Toys &gt; Building Toys</g:google_product_category>
+      <g:product_type>Building Blocks &gt; Bulk Brick Pack</g:product_type>
       <g:shipping>
         <g:country>CA</g:country>
+        <g:service>Free Standard Canada Shipping</g:service>
         <g:price>0.00 CAD</g:price>
       </g:shipping>
     </item>
     <item>
-      <g:id>NV-MB-6</g:id>
-      <g:title>Obsidian Star Dragon Trading Card Mystery Box</g:title>
-      <g:description>Obsidian-black holographic-style box featuring our geometric dragon and star-orb packaging artwork. Each box contains an assortment of trading cards (may include singles and/or booster packs from various sets and eras). Contents vary; no specific card, set, rarity or value is guaranteed. These are NorthVaults-packed mystery boxes — not original manufacturer factory-sealed products. Not affiliated with or endorsed by any trading card game publisher. Box artwork shown is our packaging design.</g:description>
-      <g:link>https://northvaults.shop/product-6.html</g:link>
-      <g:image_link>https://northvaults.shop/box-6.jpg</g:image_link>
+      <g:id>NV-TB-201-TAN</g:id>
+      <g:item_group_id>NV-TB-201</g:item_group_id>
+      <g:title>Giant Plush Teddy Bear with Gingham Bow (100 cm / 39&quot;) — Light Tan</g:title>
+      <g:description>An oversized 100 cm (39-inch) ultra-soft plush teddy bear finished with a classic gingham ribbon bow, embroidered smile, and cuddly plush filling. Available in four timeless colours — Light Tan, Cream White, Soft Pink, and Chestnut Brown — making a memorable birthday, baby-shower, or holiday gift shipped free across Canada.</g:description>
+      <g:link>https://northvaults.shop/product-6.html?color=light-tan</g:link>
+      <g:image_link>https://northvaults.shop/images/nv-tb-201-tan-1.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>325.00 CAD</g:price>
+      <g:price>99.00 CAD</g:price>
       <g:condition>new</g:condition>
       <g:brand>NorthVaults</g:brand>
+      <g:mpn>NV-TB-201-TAN</g:mpn>
+      <g:color>Light Tan</g:color>
       <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>Toys &amp; Games &gt; Games &gt; Card Games</g:google_product_category>
-      <g:product_type>Trading Card Mystery Boxes &gt; Collector</g:product_type>
+      <g:google_product_category>Toys &amp; Games &gt; Toys &gt; Dolls, Playsets &amp; Toy Figures &gt; Stuffed Toys</g:google_product_category>
+      <g:product_type>Plush Teddy Bears &gt; Giant Plush</g:product_type>
       <g:shipping>
         <g:country>CA</g:country>
+        <g:service>Free Standard Canada Shipping</g:service>
         <g:price>0.00 CAD</g:price>
       </g:shipping>
     </item>
     <item>
-      <g:id>NV-MB-7</g:id>
-      <g:title>Pearl Seraph Trading Card Mystery Box</g:title>
-      <g:description>Pearl-white and champagne-gold box featuring our winged sunstone prism packaging artwork. Each box contains an assortment of trading cards (may include singles and/or booster packs from various sets and eras). Contents vary; no specific card, set, rarity or value is guaranteed. These are NorthVaults-packed mystery boxes — not original manufacturer factory-sealed products. Not affiliated with or endorsed by any trading card game publisher. Box artwork shown is our packaging design.</g:description>
+      <g:id>NV-TB-201-CRM</g:id>
+      <g:item_group_id>NV-TB-201</g:item_group_id>
+      <g:title>Giant Plush Teddy Bear with Gingham Bow (100 cm / 39&quot;) — Cream White</g:title>
+      <g:description>An oversized 100 cm (39-inch) ultra-soft plush teddy bear finished with a classic gingham ribbon bow, embroidered smile, and cuddly plush filling. Available in four timeless colours — Light Tan, Cream White, Soft Pink, and Chestnut Brown — making a memorable birthday, baby-shower, or holiday gift shipped free across Canada.</g:description>
+      <g:link>https://northvaults.shop/product-6.html?color=cream-white</g:link>
+      <g:image_link>https://northvaults.shop/images/nv-tb-201-cream-1.jpg</g:image_link>
+      <g:additional_image_link>https://northvaults.shop/images/nv-tb-201-cream-2.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>99.00 CAD</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>NorthVaults</g:brand>
+      <g:mpn>NV-TB-201-CRM</g:mpn>
+      <g:color>Cream White</g:color>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:google_product_category>Toys &amp; Games &gt; Toys &gt; Dolls, Playsets &amp; Toy Figures &gt; Stuffed Toys</g:google_product_category>
+      <g:product_type>Plush Teddy Bears &gt; Giant Plush</g:product_type>
+      <g:shipping>
+        <g:country>CA</g:country>
+        <g:service>Free Standard Canada Shipping</g:service>
+        <g:price>0.00 CAD</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>NV-TB-201-PNK</g:id>
+      <g:item_group_id>NV-TB-201</g:item_group_id>
+      <g:title>Giant Plush Teddy Bear with Gingham Bow (100 cm / 39&quot;) — Soft Pink</g:title>
+      <g:description>An oversized 100 cm (39-inch) ultra-soft plush teddy bear finished with a classic gingham ribbon bow, embroidered smile, and cuddly plush filling. Available in four timeless colours — Light Tan, Cream White, Soft Pink, and Chestnut Brown — making a memorable birthday, baby-shower, or holiday gift shipped free across Canada.</g:description>
+      <g:link>https://northvaults.shop/product-6.html?color=soft-pink</g:link>
+      <g:image_link>https://northvaults.shop/images/nv-tb-201-pink-1.jpg</g:image_link>
+      <g:additional_image_link>https://northvaults.shop/images/nv-tb-201-pink-2.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>99.00 CAD</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>NorthVaults</g:brand>
+      <g:mpn>NV-TB-201-PNK</g:mpn>
+      <g:color>Soft Pink</g:color>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:google_product_category>Toys &amp; Games &gt; Toys &gt; Dolls, Playsets &amp; Toy Figures &gt; Stuffed Toys</g:google_product_category>
+      <g:product_type>Plush Teddy Bears &gt; Giant Plush</g:product_type>
+      <g:shipping>
+        <g:country>CA</g:country>
+        <g:service>Free Standard Canada Shipping</g:service>
+        <g:price>0.00 CAD</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>NV-TB-201-BRN</g:id>
+      <g:item_group_id>NV-TB-201</g:item_group_id>
+      <g:title>Giant Plush Teddy Bear with Gingham Bow (100 cm / 39&quot;) — Chestnut Brown</g:title>
+      <g:description>An oversized 100 cm (39-inch) ultra-soft plush teddy bear finished with a classic gingham ribbon bow, embroidered smile, and cuddly plush filling. Available in four timeless colours — Light Tan, Cream White, Soft Pink, and Chestnut Brown — making a memorable birthday, baby-shower, or holiday gift shipped free across Canada.</g:description>
+      <g:link>https://northvaults.shop/product-6.html?color=chestnut-brown</g:link>
+      <g:image_link>https://northvaults.shop/images/nv-tb-201-brown-1.jpg</g:image_link>
+      <g:additional_image_link>https://northvaults.shop/images/nv-tb-201-brown-2.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>99.00 CAD</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>NorthVaults</g:brand>
+      <g:mpn>NV-TB-201-BRN</g:mpn>
+      <g:color>Chestnut Brown</g:color>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:google_product_category>Toys &amp; Games &gt; Toys &gt; Dolls, Playsets &amp; Toy Figures &gt; Stuffed Toys</g:google_product_category>
+      <g:product_type>Plush Teddy Bears &gt; Giant Plush</g:product_type>
+      <g:shipping>
+        <g:country>CA</g:country>
+        <g:service>Free Standard Canada Shipping</g:service>
+        <g:price>0.00 CAD</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>NV-TB-202</g:id>
+      <g:title>Crimson Red Giant Plush Teddy Bear with Ribbon &amp; Heart Gift Box (91 cm / 36&quot;)</g:title>
+      <g:description>A rich crimson-red 91 cm (36-inch) plush teddy bear paired with a red heart-shaped keepsake gift box and white ribbon trim. Crafted with velvety plush fur, white muzzle and paw pads, and a matching sheer red satin neck bow — ideal for anniversaries, holidays, and special celebrations.</g:description>
       <g:link>https://northvaults.shop/product-7.html</g:link>
-      <g:image_link>https://northvaults.shop/box-7.jpg</g:image_link>
+      <g:image_link>https://northvaults.shop/images/nv-tb-202-1.jpg</g:image_link>
+      <g:additional_image_link>https://northvaults.shop/images/nv-tb-202-2.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>349.00 CAD</g:price>
+      <g:price>109.00 CAD</g:price>
       <g:condition>new</g:condition>
       <g:brand>NorthVaults</g:brand>
+      <g:mpn>NV-TB-202</g:mpn>
+      <g:color>Crimson Red</g:color>
       <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>Toys &amp; Games &gt; Games &gt; Card Games</g:google_product_category>
-      <g:product_type>Trading Card Mystery Boxes &gt; Collector</g:product_type>
+      <g:google_product_category>Toys &amp; Games &gt; Toys &gt; Dolls, Playsets &amp; Toy Figures &gt; Stuffed Toys</g:google_product_category>
+      <g:product_type>Plush Teddy Bears &gt; Gift Edition Plush</g:product_type>
       <g:shipping>
         <g:country>CA</g:country>
+        <g:service>Free Standard Canada Shipping</g:service>
         <g:price>0.00 CAD</g:price>
       </g:shipping>
     </item>
     <item>
-      <g:id>NV-MB-8</g:id>
-      <g:title>Teal Leviathan Trading Card Mystery Box</g:title>
-      <g:description>Teal-cyan and silver box featuring our sea-leviathan and ice-crystal packaging artwork. Each box contains an assortment of trading cards (may include singles and/or booster packs from various sets and eras). Contents vary; no specific card, set, rarity or value is guaranteed. These are NorthVaults-packed mystery boxes — not original manufacturer factory-sealed products. Not affiliated with or endorsed by any trading card game publisher. Box artwork shown is our packaging design.</g:description>
+      <g:id>NV-TB-203</g:id>
+      <g:title>Butter Yellow Giant Plush Teddy Bear with Satin Ribbon (91 cm / 36&quot;)</g:title>
+      <g:description>A sunny butter-yellow 91 cm (36-inch) plush teddy bear featuring fluffy soft fur, smooth white paw pads, a sweet stitched smile, and a matching sheer yellow ribbon bow. A bright, comforting companion for nurseries, bedrooms, and gifting.</g:description>
       <g:link>https://northvaults.shop/product-8.html</g:link>
-      <g:image_link>https://northvaults.shop/box-8.jpg</g:image_link>
+      <g:image_link>https://northvaults.shop/images/nv-tb-203-1.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>365.00 CAD</g:price>
+      <g:price>89.00 CAD</g:price>
       <g:condition>new</g:condition>
       <g:brand>NorthVaults</g:brand>
+      <g:mpn>NV-TB-203</g:mpn>
+      <g:color>Butter Yellow</g:color>
       <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>Toys &amp; Games &gt; Games &gt; Card Games</g:google_product_category>
-      <g:product_type>Trading Card Mystery Boxes &gt; Collector</g:product_type>
+      <g:google_product_category>Toys &amp; Games &gt; Toys &gt; Dolls, Playsets &amp; Toy Figures &gt; Stuffed Toys</g:google_product_category>
+      <g:product_type>Plush Teddy Bears &gt; Giant Plush</g:product_type>
       <g:shipping>
         <g:country>CA</g:country>
+        <g:service>Free Standard Canada Shipping</g:service>
         <g:price>0.00 CAD</g:price>
       </g:shipping>
     </item>
     <item>
-      <g:id>NV-MB-9</g:id>
-      <g:title>Magma Golem Trading Card Mystery Box</g:title>
-      <g:description>Burnt-orange and brass box featuring our volcanic stone-golem packaging artwork. Each box contains an assortment of trading cards (may include singles and/or booster packs from various sets and eras). Contents vary; no specific card, set, rarity or value is guaranteed. These are NorthVaults-packed mystery boxes — not original manufacturer factory-sealed products. Not affiliated with or endorsed by any trading card game publisher. Box artwork shown is our packaging design.</g:description>
+      <g:id>NV-TB-204</g:id>
+      <g:title>Cloud Grey Giant Plush Teddy Bear with Satin Ribbon (91 cm / 36&quot;)</g:title>
+      <g:description>A soothing cloud-grey 91 cm (36-inch) giant plush teddy bear styled with a matching sheer silver-grey ribbon bow, soft white muzzle and foot pads, and warm stitched features. Its neutral tone pairs effortlessly with modern nurseries and living spaces.</g:description>
       <g:link>https://northvaults.shop/product-9.html</g:link>
-      <g:image_link>https://northvaults.shop/box-9.jpg</g:image_link>
+      <g:image_link>https://northvaults.shop/images/nv-tb-204-1.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>389.00 CAD</g:price>
+      <g:price>89.00 CAD</g:price>
       <g:condition>new</g:condition>
       <g:brand>NorthVaults</g:brand>
+      <g:mpn>NV-TB-204</g:mpn>
+      <g:color>Cloud Grey</g:color>
       <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>Toys &amp; Games &gt; Games &gt; Card Games</g:google_product_category>
-      <g:product_type>Trading Card Mystery Boxes &gt; Collector</g:product_type>
+      <g:google_product_category>Toys &amp; Games &gt; Toys &gt; Dolls, Playsets &amp; Toy Figures &gt; Stuffed Toys</g:google_product_category>
+      <g:product_type>Plush Teddy Bears &gt; Giant Plush</g:product_type>
       <g:shipping>
         <g:country>CA</g:country>
-        <g:price>0.00 CAD</g:price>
-      </g:shipping>
-    </item>
-    <item>
-      <g:id>NV-MB-10</g:id>
-      <g:title>Cosmic Lotus Trading Card Mystery Box</g:title>
-      <g:description>Magenta-rose and chrome-silver box featuring our cosmic lotus and crescent moon packaging artwork. Each box contains an assortment of trading cards (may include singles and/or booster packs from various sets and eras). Contents vary; no specific card, set, rarity or value is guaranteed. These are NorthVaults-packed mystery boxes — not original manufacturer factory-sealed products. Not affiliated with or endorsed by any trading card game publisher. Box artwork shown is our packaging design.</g:description>
-      <g:link>https://northvaults.shop/product-10.html</g:link>
-      <g:image_link>https://northvaults.shop/box-10.jpg</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>399.00 CAD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>NorthVaults</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>Toys &amp; Games &gt; Games &gt; Card Games</g:google_product_category>
-      <g:product_type>Trading Card Mystery Boxes &gt; Collector</g:product_type>
-      <g:shipping>
-        <g:country>CA</g:country>
-        <g:price>0.00 CAD</g:price>
-      </g:shipping>
-    </item>
-    <item>
-      <g:id>NV-MB-11</g:id>
-      <g:title>Mossy Rune Trading Card Mystery Box</g:title>
-      <g:description>Forest-olive and gold-leaf box featuring our mossy rune monolith packaging artwork. Each box contains an assortment of trading cards (may include singles and/or booster packs from various sets and eras). Contents vary; no specific card, set, rarity or value is guaranteed. These are NorthVaults-packed mystery boxes — not original manufacturer factory-sealed products. Not affiliated with or endorsed by any trading card game publisher. Box artwork shown is our packaging design.</g:description>
-      <g:link>https://northvaults.shop/product-11.html</g:link>
-      <g:image_link>https://northvaults.shop/box-11.jpg</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>419.00 CAD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>NorthVaults</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>Toys &amp; Games &gt; Games &gt; Card Games</g:google_product_category>
-      <g:product_type>Trading Card Mystery Boxes &gt; Premium</g:product_type>
-      <g:shipping>
-        <g:country>CA</g:country>
-        <g:price>0.00 CAD</g:price>
-      </g:shipping>
-    </item>
-    <item>
-      <g:id>NV-MB-12</g:id>
-      <g:title>Astral Knight Trading Card Mystery Box</g:title>
-      <g:description>Midnight-navy and electric-cyan box featuring our astral knight and comet packaging artwork. Each box contains an assortment of trading cards (may include singles and/or booster packs from various sets and eras). Contents vary; no specific card, set, rarity or value is guaranteed. These are NorthVaults-packed mystery boxes — not original manufacturer factory-sealed products. Not affiliated with or endorsed by any trading card game publisher. Box artwork shown is our packaging design.</g:description>
-      <g:link>https://northvaults.shop/product-12.html</g:link>
-      <g:image_link>https://northvaults.shop/box-12.jpg</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>435.00 CAD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>NorthVaults</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>Toys &amp; Games &gt; Games &gt; Card Games</g:google_product_category>
-      <g:product_type>Trading Card Mystery Boxes &gt; Premium</g:product_type>
-      <g:shipping>
-        <g:country>CA</g:country>
-        <g:price>0.00 CAD</g:price>
-      </g:shipping>
-    </item>
-    <item>
-      <g:id>NV-MB-13</g:id>
-      <g:title>Ruby Chalice Trading Card Mystery Box</g:title>
-      <g:description>Burgundy-wine and rose-gold box featuring our winged chalice and ruby crystal packaging artwork. Each box contains an assortment of trading cards (may include singles and/or booster packs from various sets and eras). Contents vary; no specific card, set, rarity or value is guaranteed. These are NorthVaults-packed mystery boxes — not original manufacturer factory-sealed products. Not affiliated with or endorsed by any trading card game publisher. Box artwork shown is our packaging design.</g:description>
-      <g:link>https://northvaults.shop/product-13.html</g:link>
-      <g:image_link>https://northvaults.shop/box-13.jpg</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>449.00 CAD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>NorthVaults</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>Toys &amp; Games &gt; Games &gt; Card Games</g:google_product_category>
-      <g:product_type>Trading Card Mystery Boxes &gt; Premium</g:product_type>
-      <g:shipping>
-        <g:country>CA</g:country>
-        <g:price>0.00 CAD</g:price>
-      </g:shipping>
-    </item>
-    <item>
-      <g:id>NV-MB-14</g:id>
-      <g:title>Clockwork Dragon Trading Card Mystery Box</g:title>
-      <g:description>Slate-grey and copper box featuring our clockwork gear-dragon packaging artwork. Each box contains an assortment of trading cards (may include singles and/or booster packs from various sets and eras). Contents vary; no specific card, set, rarity or value is guaranteed. These are NorthVaults-packed mystery boxes — not original manufacturer factory-sealed products. Not affiliated with or endorsed by any trading card game publisher. Box artwork shown is our packaging design.</g:description>
-      <g:link>https://northvaults.shop/product-14.html</g:link>
-      <g:image_link>https://northvaults.shop/box-14.jpg</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>465.00 CAD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>NorthVaults</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>Toys &amp; Games &gt; Games &gt; Card Games</g:google_product_category>
-      <g:product_type>Trading Card Mystery Boxes &gt; Premium</g:product_type>
-      <g:shipping>
-        <g:country>CA</g:country>
-        <g:price>0.00 CAD</g:price>
-      </g:shipping>
-    </item>
-    <item>
-      <g:id>NV-MB-15</g:id>
-      <g:title>Aurora Spirit Wolf Trading Card Mystery Box</g:title>
-      <g:description>Turquoise-mint and silver box featuring our aurora spirit wolf packaging artwork. Each box contains an assortment of trading cards (may include singles and/or booster packs from various sets and eras). Contents vary; no specific card, set, rarity or value is guaranteed. These are NorthVaults-packed mystery boxes — not original manufacturer factory-sealed products. Not affiliated with or endorsed by any trading card game publisher. Box artwork shown is our packaging design.</g:description>
-      <g:link>https://northvaults.shop/product-15.html</g:link>
-      <g:image_link>https://northvaults.shop/box-15.jpg</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>479.00 CAD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>NorthVaults</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>Toys &amp; Games &gt; Games &gt; Card Games</g:google_product_category>
-      <g:product_type>Trading Card Mystery Boxes &gt; Premium</g:product_type>
-      <g:shipping>
-        <g:country>CA</g:country>
-        <g:price>0.00 CAD</g:price>
-      </g:shipping>
-    </item>
-    <item>
-      <g:id>NV-MB-16</g:id>
-      <g:title>Solar Sphinx Trading Card Mystery Box</g:title>
-      <g:description>Terracotta and bronze box featuring our winged guardian and solar disc packaging artwork. Each box contains an assortment of trading cards (may include singles and/or booster packs from various sets and eras). Contents vary; no specific card, set, rarity or value is guaranteed. These are NorthVaults-packed mystery boxes — not original manufacturer factory-sealed products. Not affiliated with or endorsed by any trading card game publisher. Box artwork shown is our packaging design.</g:description>
-      <g:link>https://northvaults.shop/product-16.html</g:link>
-      <g:image_link>https://northvaults.shop/box-16.jpg</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>495.00 CAD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>NorthVaults</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>Toys &amp; Games &gt; Games &gt; Card Games</g:google_product_category>
-      <g:product_type>Trading Card Mystery Boxes &gt; Premium</g:product_type>
-      <g:shipping>
-        <g:country>CA</g:country>
-        <g:price>0.00 CAD</g:price>
-      </g:shipping>
-    </item>
-    <item>
-      <g:id>NV-MB-17</g:id>
-      <g:title>Nebula Crystal Trading Card Mystery Box</g:title>
-      <g:description>Indigo-violet and gold box featuring our floating arcane crystals and nebula packaging artwork. Each box contains an assortment of trading cards (may include singles and/or booster packs from various sets and eras). Contents vary; no specific card, set, rarity or value is guaranteed. These are NorthVaults-packed mystery boxes — not original manufacturer factory-sealed products. Not affiliated with or endorsed by any trading card game publisher. Box artwork shown is our packaging design.</g:description>
-      <g:link>https://northvaults.shop/product-17.html</g:link>
-      <g:image_link>https://northvaults.shop/box-17.jpg</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>510.00 CAD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>NorthVaults</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>Toys &amp; Games &gt; Games &gt; Card Games</g:google_product_category>
-      <g:product_type>Trading Card Mystery Boxes &gt; Premium</g:product_type>
-      <g:shipping>
-        <g:country>CA</g:country>
-        <g:price>0.00 CAD</g:price>
-      </g:shipping>
-    </item>
-    <item>
-      <g:id>NV-MB-18</g:id>
-      <g:title>Frost Stag Trading Card Mystery Box</g:title>
-      <g:description>Ice-blue and white box featuring our crystalline frost-stag packaging artwork. Each box contains an assortment of trading cards (may include singles and/or booster packs from various sets and eras). Contents vary; no specific card, set, rarity or value is guaranteed. These are NorthVaults-packed mystery boxes — not original manufacturer factory-sealed products. Not affiliated with or endorsed by any trading card game publisher. Box artwork shown is our packaging design.</g:description>
-      <g:link>https://northvaults.shop/product-18.html</g:link>
-      <g:image_link>https://northvaults.shop/box-18.jpg</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>525.00 CAD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>NorthVaults</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>Toys &amp; Games &gt; Games &gt; Card Games</g:google_product_category>
-      <g:product_type>Trading Card Mystery Boxes &gt; Premium</g:product_type>
-      <g:shipping>
-        <g:country>CA</g:country>
-        <g:price>0.00 CAD</g:price>
-      </g:shipping>
-    </item>
-    <item>
-      <g:id>NV-MB-19</g:id>
-      <g:title>Emerald Cyber Serpent Trading Card Mystery Box</g:title>
-      <g:description>Charcoal-gunmetal and neon-emerald box featuring our arcane serpent and rune-stone packaging artwork. Each box contains an assortment of trading cards (may include singles and/or booster packs from various sets and eras). Contents vary; no specific card, set, rarity or value is guaranteed. These are NorthVaults-packed mystery boxes — not original manufacturer factory-sealed products. Not affiliated with or endorsed by any trading card game publisher. Box artwork shown is our packaging design.</g:description>
-      <g:link>https://northvaults.shop/product-19.html</g:link>
-      <g:image_link>https://northvaults.shop/box-19.jpg</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>539.00 CAD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>NorthVaults</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>Toys &amp; Games &gt; Games &gt; Card Games</g:google_product_category>
-      <g:product_type>Trading Card Mystery Boxes &gt; Premium</g:product_type>
-      <g:shipping>
-        <g:country>CA</g:country>
-        <g:price>0.00 CAD</g:price>
-      </g:shipping>
-    </item>
-    <item>
-      <g:id>NV-MB-20</g:id>
-      <g:title>Royal Griffin Trading Card Mystery Box</g:title>
-      <g:description>Royal-gold and crimson box featuring our crowned griffin emblem packaging artwork. Each box contains an assortment of trading cards (may include singles and/or booster packs from various sets and eras). Contents vary; no specific card, set, rarity or value is guaranteed. These are NorthVaults-packed mystery boxes — not original manufacturer factory-sealed products. Not affiliated with or endorsed by any trading card game publisher. Box artwork shown is our packaging design.</g:description>
-      <g:link>https://northvaults.shop/product-20.html</g:link>
-      <g:image_link>https://northvaults.shop/box-20.jpg</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>549.00 CAD</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>NorthVaults</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:google_product_category>Toys &amp; Games &gt; Games &gt; Card Games</g:google_product_category>
-      <g:product_type>Trading Card Mystery Boxes &gt; Premium</g:product_type>
-      <g:shipping>
-        <g:country>CA</g:country>
+        <g:service>Free Standard Canada Shipping</g:service>
         <g:price>0.00 CAD</g:price>
       </g:shipping>
     </item>

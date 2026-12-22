@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    { "source": "/product-10.html", "destination": "/", "permanent": true },
+    { "source": "/product-11.html", "destination": "/", "permanent": true },
+    { "source": "/product-12.html", "destination": "/", "permanent": true },
+    { "source": "/product-13.html", "destination": "/", "permanent": true },
+    { "source": "/product-14.html", "destination": "/", "permanent": true },
+    { "source": "/product-15.html", "destination": "/", "permanent": true },
+    { "source": "/product-16.html", "destination": "/", "permanent": true },
+    { "source": "/product-17.html", "destination": "/", "permanent": true },
+    { "source": "/product-18.html", "destination": "/", "permanent": true },
+    { "source": "/product-19.html", "destination": "/", "permanent": true },
+    { "source": "/product-20.html", "destination": "/", "permanent": true }
+  ]
+}
