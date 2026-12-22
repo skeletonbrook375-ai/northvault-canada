@@ -294,7 +294,7 @@ class AppState {
     const heroClass = isHero ? 'hero-box-display' : '';
     return `
       <div class="real-box-display ${heroClass}">
-        <img src="${imgSrc}" alt="${altText.replace(/"/g, '&quot;')}" class="real-box-img" loading="${isHero ? 'eager' : 'lazy'}">
+        <img src="${imgSrc}" alt="${altText.replace(/"/g, '&quot;')}" class="real-box-img" loading="eager" decoding="async">
       </div>
     `;
   }
